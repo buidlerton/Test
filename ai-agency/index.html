@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NEO Agents — ИИ‑агентство</title>
+  <meta name="description" content="ИИ‑агенты для бизнеса: автоматизация, поддержка, продажи. Минималистичный сайт с темной/светлой темой." />
+  <meta name="theme-color" content="#ffffff" id="theme-color-meta" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/styles.css" as="style" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header container">
+    <div class="logo">NEO<span>Agents</span></div>
+    <nav class="nav">
+      <a href="#agents">Агенты</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <div class="theme-toggle" aria-label="Переключить тему">
+      <input type="checkbox" id="themeSlider" aria-label="Dark mode" />
+      <label for="themeSlider" class="slider">
+        <span class="sun">☀</span>
+        <span class="moon">🌙</span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>ИИ‑агенты для роста бизнеса</h1>
+      <p class="subtitle">Продажи, поддержка, аналитика. Готовые агенты и кастомные решения.</p>
+      <div class="cta">
+        <a class="button primary" href="#contact">Запросить демо</a>
+        <a class="button ghost" href="#agents">Смотреть агентов</a>
+      </div>
+    </section>
+
+    <section id="agents" class="container section">
+      <h2>Готовые агенты</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Sales Agent</h3>
+          <p>Лиды, квалификация, follow‑up. Интеграции с CRM.</p>
+        </article>
+        <article class="card">
+          <h3>Support Agent</h3>
+          <p>24/7 поддержка клиентов на сайтах и в мессенджерах.</p>
+        </article>
+        <article class="card">
+          <h3>Research Agent</h3>
+          <p>Сбор данных, конкурентный анализ, сводные отчёты.</p>
+        </article>
+        <article class="card">
+          <h3>Ops Agent</h3>
+          <p>Рутины: ответы на письма, планирование, боты для задач.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="container section">
+      <h2>Тарифы</h2>
+      <div class="grid cards pricing">
+        <article class="card">
+          <h3>Start</h3>
+          <p class="price">$199/мес</p>
+          <ul>
+            <li>1 агент</li>
+            <li>До 5k запросов</li>
+            <li>Базовые интеграции</li>
+          </ul>
+          <a class="button primary" href="#contact">Начать</a>
+        </article>
+        <article class="card">
+          <h3>Grow</h3>
+          <p class="price">$499/мес</p>
+          <ul>
+            <li>3 агента</li>
+            <li>До 25k запросов</li>
+            <li>Расширенные интеграции</li>
+          </ul>
+          <a class="button primary" href="#contact">Выбрать</a>
+        </article>
+        <article class="card">
+          <h3>Scale</h3>
+          <p class="price">Custom</p>
+          <ul>
+            <li>Любое количество</li>
+            <li>Высокая нагрузка</li>
+            <li>Под ключ</li>
+          </ul>
+          <a class="button primary" href="#contact">Связаться</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Контакты</h2>
+      <form class="contact-form" action="https://formspree.io/f/xbldzqjy" method="POST">
+        <div class="row">
+          <input type="text" name="name" placeholder="Имя" required />
+          <input type="email" name="email" placeholder="Email" required />
+        </div>
+        <textarea name="message" rows="5" placeholder="Кратко о задаче" required></textarea>
+        <button class="button primary" type="submit">Отправить</button>
+      </form>
+      <p class="meta">Или напишите нам: <a href="mailto:hello@neoagents.ai">hello@neoagents.ai</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <span>© 2025 NEO Agents</span>
+    <a href="#" class="link">Политика конфиденциальности</a>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
