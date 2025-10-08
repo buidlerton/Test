@@ -1,0 +1,8 @@
+{
+  "name": "ai-agency-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "npx --yes serve -s . -l 5173"
+  }
+}
