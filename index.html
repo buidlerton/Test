@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AIAgency — ИИ‑агенты для вашего бизнеса</title>
+    <meta name="description" content="Минималистичный каталог ИИ‑агентов для автоматизации бизнеса. Подберите готового агента или закажите кастомного." />
+
+    <meta property="og:title" content="AIAgency — ИИ‑агенты для вашего бизнеса" />
+    <meta property="og:description" content="Каталог готовых ИИ‑агентов, разработка под задачи, простое внедрение." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="theme-color" content="#ffffff" id="meta-theme-color" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">
+          <span class="logo-mark">AIA</span>
+          <span class="logo-text">Agency</span>
+        </a>
+
+        <nav class="nav">
+          <a href="#agents">Агенты</a>
+          <a href="#pricing">Тарифы</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+
+        <div class="theme-toggle" aria-label="Переключение темы" title="Переключение темы">
+          <span class="sun" aria-hidden="true">☀️</span>
+          <input id="themeRange" type="range" min="0" max="100" value="0" aria-label="Тема: светлая ←→ темная" />
+          <span class="moon" aria-hidden="true">🌙</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1 class="hero-title" data-animate>ИИ‑агенты, которые работают за вас</h1>
+          <p class="hero-subtitle" data-animate>
+            Автоматизируйте продажи, поддержку и аналитику с помощью готовых и кастомных ИИ‑агентов. Быстрый запуск, прозрачные тарифы.
+          </p>
+          <div class="hero-actions" data-animate>
+            <a class="btn btn-primary" href="#agents">Каталог агентов</a>
+            <a class="btn btn-ghost" href="#contact">Связаться</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="agents" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Готовые ИИ‑агенты</h2>
+            <p class="muted">Подключаются за часы. Настройки под вашу воронку.</p>
+          </div>
+
+          <div class="grid cards">
+            <article class="card" data-animate>
+              <div class="card-top">
+                <h3>Агент поддержки</h3>
+                <p class="muted">24/7 ответы в чате, Email, Telegram. Эскалации на оператора.</p>
+              </div>
+              <div class="tags">
+                <span>RAG</span><span>Omni‑channel</span><span>LLM</span>
+              </div>
+              <a class="btn btn-small" href="#contact">Подробнее</a>
+            </article>
+
+            <article class="card" data-animate>
+              <div class="card-top">
+                <h3>Агент продаж</h3>
+                <p class="muted">Прогрев, квалификация лидов, бронирование встреч.</p>
+              </div>
+              <div class="tags">
+                <span>CRM</span><span>Sequencing</span><span>Voice</span>
+              </div>
+              <a class="btn btn-small" href="#contact">Подробнее</a>
+            </article>
+
+            <article class="card" data-animate>
+              <div class="card-top">
+                <h3>Аналитик</h3>
+                <p class="muted">Отчеты по данным, аномалии, рекомендации в Slack.</p>
+              </div>
+              <div class="tags">
+                <span>BI</span><span>SQL</span><span>Slack</span>
+              </div>
+              <a class="btn btn-small" href="#contact">Подробнее</a>
+            </article>
+
+            <article class="card" data-animate>
+              <div class="card-top">
+                <h3>Контент‑агент</h3>
+                <p class="muted">Генерация постов, статей и рассылок по гайдам.</p>
+              </div>
+              <div class="tags">
+                <span>GenAI</span><span>Brand</span><span>SEO</span>
+              </div>
+              <a class="btn btn-small" href="#contact">Подробнее</a>
+            </article>
+
+            <article class="card" data-animate>
+              <div class="card-top">
+                <h3>Оператор звонков</h3>
+                <p class="muted">Голосовой ИИ: приём заказов, напоминания, опросы.</p>
+              </div>
+              <div class="tags">
+                <span>Voice</span><span>STT/TTS</span><span>IVR</span>
+              </div>
+              <a class="btn btn-small" href="#contact">Подробнее</a>
+            </article>
+
+            <article class="card" data-animate>
+              <div class="card-top">
+                <h3>Агент интеграций</h3>
+                <p class="muted">Пайплайны между CRM, Helpdesk, Google Sheets, Notion.</p>
+              </div>
+              <div class="tags">
+                <span>Zapier</span><span>Make</span><span>API</span>
+              </div>
+              <a class="btn btn-small" href="#contact">Подробнее</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Тарифы</h2>
+            <p class="muted">Прозрачно. Платите за ценность, а не за хайп.</p>
+          </div>
+
+          <div class="grid pricing">
+            <article class="price-card" data-animate>
+              <h3>Starter</h3>
+              <p class="price">$199<span class="per">/мес</span></p>
+              <ul class="features">
+                <li>1 агент</li>
+                <li>До 5k сообщений</li>
+                <li>Базовая поддержка</li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="#contact">Начать</a>
+            </article>
+
+            <article class="price-card featured" data-animate>
+              <h3>Pro</h3>
+              <p class="price">$699<span class="per">/мес</span></p>
+              <ul class="features">
+                <li>До 3 агентов</li>
+                <li>Приоритетная поддержка</li>
+                <li>Интеграции с CRM</li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="#contact">Выбрать</a>
+            </article>
+
+            <article class="price-card" data-animate>
+              <h3>Enterprise</h3>
+              <p class="price">Custom</p>
+              <ul class="features">
+                <li>Неограниченно агентов</li>
+                <li>SLA и SSO</li>
+                <li>On‑prem/Private Cloud</li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="#contact">Запросить</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="logo footer-logo">
+            <span class="logo-mark">AIA</span><span class="logo-text">Agency</span>
+          </div>
+          <p class="muted">Создаём и внедряем ИИ‑агентов под задачи бизнеса.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="mailto:hello@aiagency.dev">hello@aiagency.dev</a>
+          <a href="https://t.me/aiagency" target="_blank" rel="noopener">Telegram</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span class="muted">© <span id="year"></span> AIAgency</span>
+      </div>
+    </footer>
+  </body>
+</html>
