@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Агентство - Готовые ИИ-решения</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 17L12 22L22 17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="logo-text">AI Agency</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#agents">Агенты</a></li>
+                    <li><a href="#features">Преимущества</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+                <button class="nav-cta">Начать</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title fade-in-up">
+                        Готовые ИИ-агенты для вашего бизнеса
+                    </h1>
+                    <p class="hero-description fade-in-up delay-1">
+                        Автоматизируйте процессы с помощью наших умных AI-решений. 
+                        Быстрая интеграция, максимальная эффективность.
+                    </p>
+                    <div class="hero-buttons fade-in-up delay-2">
+                        <button class="btn-primary">Смотреть агентов</button>
+                        <button class="btn-secondary">Узнать больше</button>
+                    </div>
+                    <div class="hero-stats fade-in-up delay-3">
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Готовых агентов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-label">Довольных клиентов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">99%</div>
+                            <div class="stat-label">Время работы</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card card-1">
+                        <div class="card-icon">🤖</div>
+                        <div class="card-text">AI Ассистент</div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-icon">📊</div>
+                        <div class="card-text">Аналитика</div>
+                    </div>
+                    <div class="floating-card card-3">
+                        <div class="card-icon">💬</div>
+                        <div class="card-text">Чат-боты</div>
+                    </div>
+                    <div class="gradient-orb orb-1"></div>
+                    <div class="gradient-orb orb-2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agents Section -->
+    <section id="agents" class="agents">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наши AI-агенты</h2>
+                <p class="section-description">
+                    Выберите готовое решение для вашего бизнеса
+                </p>
+            </div>
+            
+            <div class="agents-grid">
+                <div class="agent-card">
+                    <div class="agent-icon">💼</div>
+                    <h3 class="agent-title">Бизнес-ассистент</h3>
+                    <p class="agent-description">
+                        Автоматизирует рутинные задачи, планирует встречи и управляет документами
+                    </p>
+                    <ul class="agent-features">
+                        <li>Планирование задач</li>
+                        <li>Обработка email</li>
+                        <li>Генерация отчетов</li>
+                    </ul>
+                    <div class="agent-footer">
+                        <span class="agent-price">от 2,999₽/мес</span>
+                        <button class="btn-outline">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="agent-card featured">
+                    <div class="badge">Популярно</div>
+                    <div class="agent-icon">💬</div>
+                    <h3 class="agent-title">Умный чат-бот</h3>
+                    <p class="agent-description">
+                        Обрабатывает запросы клиентов 24/7, повышает конверсию и снижает нагрузку на поддержку
+                    </p>
+                    <ul class="agent-features">
+                        <li>Поддержка 24/7</li>
+                        <li>Многоязычность</li>
+                        <li>Интеграция с CRM</li>
+                    </ul>
+                    <div class="agent-footer">
+                        <span class="agent-price">от 4,999₽/мес</span>
+                        <button class="btn-primary">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="agent-card">
+                    <div class="agent-icon">📈</div>
+                    <h3 class="agent-title">Аналитик данных</h3>
+                    <p class="agent-description">
+                        Анализирует большие объемы данных и предоставляет визуализированные инсайты
+                    </p>
+                    <ul class="agent-features">
+                        <li>Обработка больших данных</li>
+                        <li>Предиктивная аналитика</li>
+                        <li>Дашборды в реальном времени</li>
+                    </ul>
+                    <div class="agent-footer">
+                        <span class="agent-price">от 5,999₽/мес</span>
+                        <button class="btn-outline">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="agent-card">
+                    <div class="agent-icon">✍️</div>
+                    <h3 class="agent-title">Контент-мейкер</h3>
+                    <p class="agent-description">
+                        Создает качественный контент для блогов, соцсетей и маркетинговых материалов
+                    </p>
+                    <ul class="agent-features">
+                        <li>Генерация текстов</li>
+                        <li>SEO-оптимизация</li>
+                        <li>Адаптация под бренд</li>
+                    </ul>
+                    <div class="agent-footer">
+                        <span class="agent-price">от 3,499₽/мес</span>
+                        <button class="btn-outline">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="agent-card">
+                    <div class="agent-icon">🎯</div>
+                    <h3 class="agent-title">Маркетинговый AI</h3>
+                    <p class="agent-description">
+                        Оптимизирует рекламные кампании и помогает находить целевую аудиторию
+                    </p>
+                    <ul class="agent-features">
+                        <li>Таргетинг аудитории</li>
+                        <li>A/B тестирование</li>
+                        <li>Оптимизация бюджета</li>
+                    </ul>
+                    <div class="agent-footer">
+                        <span class="agent-price">от 6,999₽/мес</span>
+                        <button class="btn-outline">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="agent-card">
+                    <div class="agent-icon">🔒</div>
+                    <h3 class="agent-title">Агент безопасности</h3>
+                    <p class="agent-description">
+                        Мониторит угрозы, обнаруживает аномалии и защищает ваши системы
+                    </p>
+                    <ul class="agent-features">
+                        <li>Обнаружение угроз</li>
+                        <li>Мониторинг 24/7</li>
+                        <li>Автоматическое реагирование</li>
+                    </ul>
+                    <div class="agent-footer">
+                        <span class="agent-price">от 7,999₽/мес</span>
+                        <button class="btn-outline">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Почему выбирают нас</h2>
+                <p class="section-description">
+                    Преимущества работы с нашим агентством
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Быстрая интеграция</h3>
+                    <p class="feature-description">
+                        Запустите AI-агента за считанные минуты с помощью нашей простой документации
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3 class="feature-title">Гибкая настройка</h3>
+                    <p class="feature-description">
+                        Адаптируйте агентов под свои нужды с помощью интуитивного интерфейса
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3 class="feature-title">Безопасность данных</h3>
+                    <p class="feature-description">
+                        Все данные шифруются и хранятся согласно международным стандартам
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📞</div>
+                    <h3 class="feature-title">Поддержка 24/7</h3>
+                    <p class="feature-description">
+                        Наша команда всегда готова помочь вам в любое время суток
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3 class="feature-title">Прозрачное ценообразование</h3>
+                    <p class="feature-description">
+                        Никаких скрытых платежей, только честные и понятные тарифы
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Аналитика и отчеты</h3>
+                    <p class="feature-description">
+                        Отслеживайте эффективность агентов в реальном времени
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="contact-title">Готовы начать?</h2>
+                    <p class="contact-description">
+                        Свяжитесь с нами и получите бесплатную консультацию по выбору AI-агента для вашего бизнеса
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">📧</div>
+                            <div class="method-info">
+                                <div class="method-label">Email</div>
+                                <div class="method-value">info@ai-agency.ru</div>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">📱</div>
+                            <div class="method-info">
+                                <div class="method-label">Телефон</div>
+                                <div class="method-value">+7 (495) 123-45-67</div>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">💬</div>
+                            <div class="method-info">
+                                <div class="method-label">Telegram</div>
+                                <div class="method-value">@ai_agency_bot</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Имя</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>AI Agency</span>
+                    </div>
+                    <p class="footer-description">
+                        Революционные AI-решения для современного бизнеса
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Продукты</h4>
+                    <ul class="footer-links">
+                        <li><a href="#agents">AI-агенты</a></li>
+                        <li><a href="#">Документация</a></li>
+                        <li><a href="#">API</a></li>
+                        <li><a href="#">Цены</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Компания</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Блог</a></li>
+                        <li><a href="#">Карьера</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Поддержка</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Помощь</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Статус</a></li>
+                        <li><a href="#">Обратная связь</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI Agency. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
