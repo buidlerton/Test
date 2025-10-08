@@ -11,7 +11,8 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://example.com/">
     <meta property="og:image" content="/og.png">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🤖</text></svg>">
+    <link rel="canonical" href="https://example.com/">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <link rel="stylesheet" href="./styles.css">
     <script>
       (function() {
@@ -46,11 +47,11 @@
     </header>
 
     <main>
-      <section class="hero" id="hero">
+      <section class="hero reveal" id="hero" style="--reveal-delay: .05s">
         <div class="container">
-          <h1>ИИ‑агенты, которые работают за вас</h1>
-          <p class="lead">Автоматизируйте поддержку, продажи и аналитику. Просто подключите — остальное сделает агент.</p>
-          <div class="actions">
+          <h1 class="reveal" style="--reveal-delay: .1s">ИИ‑агенты, которые работают за вас</h1>
+          <p class="lead reveal" style="--reveal-delay: .15s">Автоматизируйте поддержку, продажи и аналитику. Просто подключите — остальное сделает агент.</p>
+          <div class="actions reveal" style="--reveal-delay: .2s">
             <a href="#agents" class="btn primary">Смотреть агентов</a>
             <a href="#contact" class="btn">Запросить демо</a>
           </div>
@@ -59,19 +60,22 @@
 
       <section class="section" id="agents" aria-labelledby="agents-title">
         <div class="container">
-          <h2 id="agents-title">Готовые ИИ‑агенты</h2>
+          <h2 id="agents-title" class="reveal">Готовые ИИ‑агенты</h2>
           <div class="cards">
-            <article class="card">
+            <article class="card reveal" style="--reveal-delay: .05s">
               <h3>Агент Поддержки</h3>
               <p>Отвечает на вопросы 24/7, маршрутизирует сложные кейсы, снижает нагрузку на операторов.</p>
+              <button class="btn small more" type="button">Подробнее</button>
             </article>
-            <article class="card">
+            <article class="card reveal" style="--reveal-delay: .1s">
               <h3>Агент Продаж</h3>
               <p>Лиды, квалификация, follow‑up и бронирования. Интеграции с CRM.</p>
+              <button class="btn small more" type="button">Подробнее</button>
             </article>
-            <article class="card">
+            <article class="card reveal" style="--reveal-delay: .15s">
               <h3>Агент Аналитики</h3>
               <p>Собирает данные, отвечает на вопросы на естественном языке, строит отчёты.</p>
+              <button class="btn small more" type="button">Подробнее</button>
             </article>
           </div>
         </div>
@@ -79,9 +83,9 @@
 
       <section class="section" id="pricing" aria-labelledby="pricing-title">
         <div class="container">
-          <h2 id="pricing-title">Тарифы</h2>
+          <h2 id="pricing-title" class="reveal">Тарифы</h2>
           <div class="cards pricing">
-            <article class="card">
+            <article class="card reveal" style="--reveal-delay: .05s">
               <h3>Старт</h3>
               <p class="price">$99/мес</p>
               <ul>
@@ -91,7 +95,7 @@
               </ul>
               <a href="#contact" class="btn small">Выбрать</a>
             </article>
-            <article class="card featured">
+            <article class="card featured reveal" style="--reveal-delay: .1s">
               <h3>Бизнес</h3>
               <p class="price">$399/мес</p>
               <ul>
@@ -101,7 +105,7 @@
               </ul>
               <a href="#contact" class="btn small primary">Выбрать</a>
             </article>
-            <article class="card">
+            <article class="card reveal" style="--reveal-delay: .15s">
               <h3>Энтерпрайз</h3>
               <p class="price">Индивидуально</p>
               <ul>
@@ -115,18 +119,35 @@
         </div>
       </section>
 
+      <section class="section" id="cta" aria-label="Призыв к действию">
+        <div class="container">
+          <div class="cta-band reveal" style="--reveal-delay: .05s">
+            <div class="row">
+              <div>
+                <h3>Готовы усилить команду ИИ‑агентами?</h3>
+                <p class="lead">Подберём решение под ваши процессы за 30 минут.</p>
+              </div>
+              <div class="actions">
+                <a href="#contact" class="btn primary">Запросить консультацию</a>
+                <a href="#agents" class="btn">Каталог агентов</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="section" id="faq" aria-labelledby="faq-title">
         <div class="container">
-          <h2 id="faq-title">Вопросы и ответы</h2>
-          <details>
+          <h2 id="faq-title" class="reveal">Вопросы и ответы</h2>
+          <details class="reveal" style="--reveal-delay: .05s">
             <summary>Как быстро можно запустить агента?</summary>
             <p>От 1 до 5 дней, в зависимости от интеграций и сценариев.</p>
           </details>
-          <details>
+          <details class="reveal" style="--reveal-delay: .1s">
             <summary>С какими системами интеграция?</summary>
             <p>CRM (HubSpot, Pipedrive), helpdesk, базы знаний, мессенджеры, телефония.</p>
           </details>
-          <details>
+          <details class="reveal" style="--reveal-delay: .15s">
             <summary>Какие языки поддерживаются?</summary>
             <p>RU, EN и другие по запросу.</p>
           </details>
@@ -135,27 +156,43 @@
 
       <section class="section" id="contact" aria-labelledby="contact-title">
         <div class="container">
-          <h2 id="contact-title">Связаться с нами</h2>
-          <form class="contact-form" action="https://formspree.io/f/mayvlxyz" method="POST">
+          <h2 id="contact-title" class="reveal">Связаться с нами</h2>
+          <form class="contact-form reveal" action="https://formspree.io/f/mayvlxyz" method="POST" style="--reveal-delay: .05s" novalidate>
             <div class="grid">
               <label>
                 Имя
                 <input name="name" required>
+                <small class="error-text" aria-live="polite"></small>
               </label>
               <label>
                 Email
                 <input type="email" name="email" required>
+                <small class="error-text" aria-live="polite"></small>
               </label>
             </div>
             <label>
               Сообщение
               <textarea name="message" rows="4" required></textarea>
+              <small class="error-text" aria-live="polite"></small>
             </label>
             <button class="btn primary" type="submit">Отправить</button>
           </form>
         </div>
       </section>
     </main>
+
+    <dialog id="agentModal" class="modal" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Агент</h3>
+        <form method="dialog"><button class="close" aria-label="Закрыть">✕</button></form>
+      </div>
+      <div class="body">
+        <p id="modalDesc" class="lead"></p>
+      </div>
+      <div class="actions" style="margin-top:12px">
+        <a href="#contact" class="btn primary">Запросить демо</a>
+      </div>
+    </dialog>
 
     <footer class="site-footer">
       <div class="container footer-inner">
@@ -166,4 +203,4 @@
 
     <script src="./script.js" defer></script>
   </body>
-  </html>
+</html>
